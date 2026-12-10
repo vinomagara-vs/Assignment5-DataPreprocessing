@@ -5,7 +5,7 @@ The dataset contains patient information and medical measurements such as Age, B
 The main objective is to identify and handle missing values, inconsistent categorical data, duplicate records, and extreme outliers. Feature encoding and scaling are also performed to make the dataset suitable for machine learning models.
 
 **Technologies Used**
-Python: Data preprocessing and analysis
+Python: Data preprocessing and analysis 		 
 Pandas: Data cleaning and manipulation
 NumPy: Numerical operations
 Matplotlib & Seaborn: Data visualization
